@@ -1,4 +1,4 @@
-export function masodfokucucc(obj = (a, b, c)) {
+export function masodfokucucc(a, b, c) {
   const diszkriminans = b * b - 4 * a * c;
 
   if (diszkriminans > 0) {
