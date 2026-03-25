@@ -37,6 +37,13 @@ export function test() {
       vart: { x1: "Nincs valós megoldás", x2: "Nincs valós megoldás" },
       szoveg: "b=0",
     },
+    {
+      a: 0,
+      b: 0,
+      c: 0,
+      vart: { x1: "Nincs valós megoldás", x2: "Nincs valós megoldás" },
+      szoveg: "a,b,c=0",
+    },
   ];
 
   tesztEsetek.forEach((element) => {
